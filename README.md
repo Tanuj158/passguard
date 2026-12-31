@@ -9,7 +9,7 @@ This project only runs on your own machine. Use sample passwords in demos, never
 ## Run
     python -m venv .venv
     source .venv/bin/activate      # Windows: .venv\Scripts\activate
-    python passguard.py
+    python pass_guard.py
 
 No third-party packages are needed.
 
